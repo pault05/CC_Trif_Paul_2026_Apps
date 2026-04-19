@@ -315,3 +315,5 @@ Frontend app settings:
 ## License - 2
 
 This project is licensed under the MIT License. See [LICENSE](LICENSE).
+
+## TEST GIT

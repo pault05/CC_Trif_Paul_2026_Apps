@@ -25,3 +25,4 @@ local.settings.json
 # IDE
 .idea/
 .vscode/
+*.example
